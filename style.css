@@ -1,0 +1,109 @@
+
+/* --- ESTILO GERAL DA PÁGINA --- */
+       body {
+    /* --- IMAGEM DE FUNDO --- */
+    background-image: url('img/Gemini_Generated_Image_glokdlglokdlglok.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed; /* Imagem parada ao rolar */
+    padding-top: 100px;
+    margin: 0; 
+    min-height: 100vh; /* Garante altura mínima */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte mais moderna e limpa */
+}
+
+/* --- ESTILO DOS TÍTULOS --- */
+h1, h2 {
+    text-align: center;
+    color: #00ffcc; 
+    text-shadow: 3px 3px 0px #000000; /* Sombra preta forte para separar a letra da imagem de fundo */
+    background-color: rgba(0, 0, 0, 0.6); /* Um fundo preto transparente atrás do texto para não ficar "feio" ou confuso */
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 15px auto; /* Centraliza a caixa de texto */
+    width: fit-content; /* A caixa só ocupa o tamanho do texto */
+}
+   .painel-rpg {
+          position: fixed; /* Tira o elemento do fluxo normal e "cola" na tela */
+          top: 0;          /* Cola no topo */
+          left: 0;         /* Cola na esquerda */
+          width: 100%;     /* Ocupa a largura total da tela */
+          z-index: 1000;   /* Garante que o painel flutua POR CIMA dos heróis */
+    
+        /* Estilo Visual */
+         background-color: rgba(34, 34, 34, 0.95); /* Fundo escuro levemente transparente */
+         color: #00ffcc;
+         border-bottom: 2px solid #00ffcc; /* Borda só em baixo */
+         padding: 15px;
+         text-align: center;
+         font-size: 1.2rem;
+         box-shadow: 0 4px 15px rgba(0, 255, 204, 0.3);
+         font-family: 'Courier New', monospace;
+                   }
+
+/* --- ESTILO DOS CARDS DE HERÓIS --- */
+/* Container flexível para os cards */
+.lista-herois {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards vão para a linha de baixo se não houver espaço */
+    gap: 20px; /* Espaço entre os cards */
+    padding: 0;
+    list-style: none;
+    justify-content: center; /* Centraliza os cards na tela */
+}
+
+/* Define o tamanho e a borda de CADA card */
+.lista-herois li {
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.95); 
+    border: 2px solid #00ffcc; /* Borda fina na cor neon para manter o tema */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave apenas para dar profundidade (sem ser escura demais) */
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transições suaves */
+}
+
+/* Estilização da imagem do herói */
+.lista-herois img {
+    width: 100%; /* A imagem ocupa 100% da largura do card (300px) */
+    height: 200px; /* altura igual para todos */
+    object-fit: cover; /* Corta a imagem proporcionalmente para preencher o espaço sem esticar/deformar */
+}
+
+/* Efeito quando o mouse passa por cima do card */
+.lista-herois li:hover {
+    
+    transform: translateY(-10px); /* Sobe o card */
+    background-color: #ffffff;/* Fundo fica 100% branco sólido ao passar o mouse */
+    box-shadow: /* AQUI ESTÁ O NEON (Só do lado de fora) */
+        0 0 15px rgba(0, 255, 204, 0.5), /* Brilho médio */
+        0 0 30px rgba(0, 255, 204, 0.3); /* Aura difusa */
+        
+    cursor: pointer;
+    border-color: #00ffcc; /* Mantém a borda neon */
+}
+
+/* Estilização do texto */
+
+.card-info {
+    padding: 15px;
+    text-align: left;
+    color: #333; 
+}
+
+
+.card-info h3 {
+    color: #008f7a; 
+    margin-top: 0;
+    text-shadow: none; 
+    text-align: center;
+}
+
+ footer {
+            text-align: center; /* Centraliza o rodapé */
+            color: #ffffff; /* Cor do texto branca para contraste */
+            margin-top: 20px; /* Espaço acima do rodapé */
+        }   
